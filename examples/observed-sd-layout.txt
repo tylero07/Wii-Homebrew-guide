@@ -1,0 +1,46 @@
+Sanitized read-only audit of the field-report SD card
+Audit date: 2026-08-10
+
+Storage:
+- SDXC card, nominal 256 GB (238 GiB mounted capacity)
+- mounted filesystem reported by macOS as msdos
+- approximately 32 GiB used and 206 GiB available
+- volume label: wii storage
+
+Relevant layout:
+SD:/
+├── apps/
+│   ├── d2x-cios-installer/
+│   │   ├── boot.dol
+│   │   ├── ciosmaps.xml
+│   │   └── d2x-v11-beta1/
+│   └── wiiflow/
+│       ├── boot.dol
+│       ├── icon.png
+│       └── meta.xml
+├── Apps1/                         (legacy duplicate app tree)
+├── bootmii/
+├── 0000000100000026/4123/        (IOS38 source directory)
+├── 0000000100000038/5661/        (IOS56 source directory)
+├── 0000000100000039/5918/        (IOS57 source directory)
+├── 000000010000003A/6175/        (IOS58 source directory)
+├── IOS56-64-v5661.wad             (offline d2x input; do not publish)
+├── IOS57-64-v5918.wad             (offline d2x input; do not publish)
+├── nand.bin                       (private; do not publish)
+├── keys.bin                       (private; do not publish)
+├── wiiflow/
+│   ├── boxcovers/                 (7 matching GAMEID.png files)
+│   ├── cache/
+│   ├── languages/
+│   ├── settings/
+│   └── themes_lite/
+└── wbfs/
+    ├── 7 valid Title [GAMEID]/GAMEID.wbfs game layouts
+    ├── 1 of those games split as GAMEID.wbfs + GAMEID.wbf1
+    └── 2 leftover RVZ files that WiiFlow cannot load
+
+Other observations:
+- AppleDouble ._* metadata is present.
+- macOS Spotlight/Trash metadata directories are present.
+- The filesystem tree alone cannot prove which cIOS slots are installed in NAND.
+- No files were changed or deleted during this audit.

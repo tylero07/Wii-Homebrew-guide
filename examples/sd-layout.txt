@@ -1,0 +1,37 @@
+SD:/
+├── apps/
+│   ├── d2x-cios-installer/
+│   │   ├── boot.dol
+│   │   ├── meta.xml
+│   │   ├── ciosmaps.xml
+│   │   └── d2x-v11-beta3/
+│   ├── priiloader/
+│   │   └── boot.dol
+│   └── wiiflow/
+│       ├── boot.dol
+│       ├── icon.png
+│       └── meta.xml
+├── bootmii/
+│   └── ...
+├── wiiflow/
+│   ├── boxcovers/
+│   │   ├── GAME01.png
+│   │   └── GAME02.png
+│   ├── cache/
+│   ├── languages/
+│   ├── settings/
+│   └── themes_lite/
+└── wbfs/
+    ├── Example Game [GAME01]/
+    │   └── GAME01.wbfs
+    └── Example Large Game [GAME02]/
+        ├── GAME02.wbfs
+        └── GAME02.wbf1
+
+Private files that may exist but must never be committed:
+- nand.bin
+- keys.bin
+- LetterBomb private bundle tied to a console MAC
+- clean Nintendo IOS WAD inputs
+- game ISO/RVZ/WBFS files
+- DLC/license files
